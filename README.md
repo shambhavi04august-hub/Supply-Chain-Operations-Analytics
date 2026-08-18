@@ -628,4 +628,3 @@ This project demonstrates the application of **Excel, SQL, and Power BI** to ana
 
 ⭐ **If you find this project useful, consider starring the repository!**
 
-````
