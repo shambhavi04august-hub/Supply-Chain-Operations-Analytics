@@ -629,16 +629,3 @@ This project demonstrates the application of **Excel, SQL, and Power BI** to ana
 ⭐ **If you find this project useful, consider starring the repository!**
 
 ````
-
-**Recommended GitHub files:**
-
-```text
-Supply-Chain-Operations-Analytics/
-├── README.md
-├── Dataset/
-├── Excel/
-├── SQL/
-└── PowerBI/
-````
-
-The presentation specifically identifies **Excel, Power BI, and MySQL** as the core platforms and covers order tracking, delivery performance, supplier analysis, warehouse efficiency, inventory management, and shipping-cost optimization. 
